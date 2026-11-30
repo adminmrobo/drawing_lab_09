@@ -1,0 +1,55 @@
+# 구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 그림 요청 03_1부_본문
+첨부할 참고 그림: haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## s1_1_axes.webp  (1부 1단계 본문 · 01_audition.html · 최종 1200×675 WebP)
+설명: 하루의 헤어 다섯 장 — 같은 얼굴과 표정에서 길이만, 묶음만, 정돈만, 대칭만, 실루엣만 바꾼 머리를 한 줄로 놓은 비교 그림
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: 5 bust portraits side by side in one row, identical framing, lighting and expression, thin light-gray borders.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: short (above the ears), half-up (upper part tied, lower part loose), neat, symmetric, silhouette between rounded and pointed. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 2: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: long (to the waist), fully tied up, neat, symmetric, silhouette between rounded and pointed. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 3: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: long (to the waist), half-up (upper part tied, lower part loose), messy with many flyaway strands, symmetric, silhouette between rounded and pointed. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 4: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: long (to the waist), half-up (upper part tied, lower part loose), neat, clearly asymmetric (side-swept parting, one side longer), silhouette between rounded and pointed. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 5: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: long (to the waist), half-up (upper part tied, lower part loose), neat, symmetric, spiky, sharp-edged silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Each panel changes ONLY one hair axis from Haru's usual hair: 1 shorter, 2 fully tied, 3 messy, 4 asymmetric, 5 spiky silhouette. Same face, same calm smile, same outfit.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## s1_2_dist.webp  (1부 2단계 본문 · 01_audition.html · 최종 1200×675 WebP)
+설명: 하루와 시아가 나란히 선 오디션 사진 같은 그림 — 두 사람 사이 바닥에 줄자가 놓여 있고, 머리 모양의 차이(번 두 개와 생머리)가 잘 보이는 장면
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: two adults standing side by side at an audition, full upper body, a measuring tape lies on the floor between them.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: long (to the waist), half-up (upper part tied, lower part loose), neat, symmetric, silhouette between rounded and pointed. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 2: Sia (adult intern in her twenties, jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar. Hairstyle: long (to the waist), worn loose, very neat and sleek, symmetric, rounded, soft silhouette. Keep her identity marks exactly: jet-black hair color, no hair accessories.
+Bright laboratory audition corner, white walls, soft daylight.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## s1_3_back.webp  (1부 3단계 본문 · 01_audition.html · 최종 1200×675 WebP)
+설명: 모아의 하이 포니테일 정면 그림과 오른쪽 아래의 뒷모습 원형 확대 — 정면에서는 포니테일이 거의 안 보이고, 원 안에서 묶은 자리와 꼬리가 보인다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: one bust portrait facing the viewer, with a round inset circle in the lower right showing the SAME hairstyle from behind.
+Character: Moa (adult intern in her twenties, ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse. Hairstyle: long (to the waist), fully tied up, very neat and sleek, symmetric, rounded, soft silhouette. Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## s1_4_mark.webp  (1부 4단계 본문 · 01_audition.html · 최종 1200×675 WebP)
+설명: 하루의 헤어 세 장 — 왼쪽은 평소 머리, 가운데는 보브지만 번 두 개와 앞머리 남색 줄이 남은 하루, 오른쪽은 표지가 사라져 다른 사람처럼 보이는 보브
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: 3 bust portraits side by side in one row, identical framing, lighting and expression, thin light-gray borders.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: long (to the waist), half-up (upper part tied, lower part loose), neat, symmetric, silhouette between rounded and pointed. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 2: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, worn loose, very neat and sleek, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 3: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, worn loose, very neat and sleek, symmetric, rounded, soft silhouette. In this panel the two buns and the navy streak are missing, plain light pink hair.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.

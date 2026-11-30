@@ -1,0 +1,50 @@
+# 구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 그림 요청 13_6부_직접만들기
+첨부할 참고 그림: haru_anime_base.png, haru_sheet.png, moa_anime_base.png, moa_sheet.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## m6_1a.webp  (6부 직접 만들기 1 A · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 고치는 조각(표지 줄)을 넣은 흑화 하루
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: one bust portrait (head and shoulders), three-quarter view.
+Character: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: shoulder-to-chest length, worn loose, messy with many flyaway strands, clearly asymmetric (side-swept parting, one side longer), spiky, sharp-edged silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color. Cold expression.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## m6_1b.webp  (6부 직접 만들기 1 B · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 실패 요청 그대로 — 표지 줄 없이 빌런 헤어만 적은 하루
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: one bust portrait (head and shoulders), three-quarter view.
+Character: Haru, wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: shoulder-to-chest length, worn loose, messy with many flyaway strands, clearly asymmetric (side-swept parting, one side longer), spiky, sharp-edged silhouette. Cold expression.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## m6_2a.webp  (6부 직접 만들기 2 A · 06_failure_lab.html · 최종 1200×675 WebP)
+설명: 역광 원경 — 둥근 번 두 개와 뾰족한 머리의 실루엣으로 구별되는 두 사람
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: wide far shot, two small figures facing each other, backlit.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 2: Moa (adult intern in her twenties, ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse. Hairstyle: chin-to-shoulder length, fully tied up, messy with many flyaway strands, clearly asymmetric (side-swept parting, one side longer), spiky, sharp-edged silhouette. Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color.
+The heroine's outline shows two round buns; the villain's outline is spiky and asymmetric.
+Sunset hill set, strong backlight.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## m6_2b.webp  (6부 직접 만들기 2 B · 06_failure_lab.html · 최종 1200×675 WebP)
+설명: 실패 요청 그대로 — 실루엣을 적지 않은 역광 원경
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: wide far shot, two small figures facing each other, backlit.
+Person 1: Haru.
+Person 2: Moa.
+Sunset hill set, strong backlight.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.

@@ -1,0 +1,51 @@
+# 구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 그림 요청 10_3부_직접만들기
+첨부할 참고 그림: moa_anime_base.png, moa_sheet.png, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## m3_1a.webp  (3부 직접 만들기 1 A · 03_villain.html · 최종 600×900 WebP)
+설명: 거울형 빌런 모아 — 하루처럼 번 두 개로 묶었지만 흐트러지고 비대칭이며 끝이 뾰족한 머리
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: one upper-body portrait (head to waist), three-quarter view.
+Character: Moa (adult intern in her twenties, ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse. Hairstyle: chin-to-shoulder length, fully tied up, messy with many flyaway strands, clearly asymmetric (side-swept parting, one side longer), spiky, sharp-edged silhouette. Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color. Playful villain smirk.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## m3_1b.webp  (3부 직접 만들기 1 B · 03_villain.html · 최종 600×900 WebP)
+설명: 모든 축을 뒤집은 정반대형 빌런 모아 — 풀어 헤친 비대칭의 뾰족한 머리
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: one upper-body portrait (head to waist), three-quarter view.
+Character: Moa (adult intern in her twenties, ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse. Hairstyle: chin-to-shoulder length, fully tied up, messy with many flyaway strands, clearly asymmetric (side-swept parting, one side longer), spiky, sharp-edged silhouette. Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color. Playful villain smirk.
+Plain off-white studio background, soft even front light.
+Same image. Change only: the hair is also no longer tied: all hair worn loose, shoulder length (opposite of the heroine on every axis). Keep the same framing.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## m3_2a.webp  (3부 직접 만들기 2 A · 03_villain.html · 최종 1200×675 WebP)
+설명: 주인공 하루와 라이벌 시아 — 시아는 단정한 하이 포니테일
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: two adults side by side, upper body.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 2: Sia (adult intern in her twenties, jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar. Hairstyle: long (to the waist), fully tied up, very neat and sleek, symmetric, rounded, soft silhouette. Keep her identity marks exactly: jet-black hair color, no hair accessories.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## m3_2b.webp  (3부 직접 만들기 2 B · 03_villain.html · 최종 1200×675 WebP)
+설명: 같은 그림에서 시아도 하루와 같은 양쪽 번 머리를 해 두 사람이 헷갈리는 그림
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: two adults side by side, upper body.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 2: Sia (adult intern in her twenties, jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar. Hairstyle: long (to the waist), fully tied up, very neat and sleek, symmetric, rounded, soft silhouette. Keep her identity marks exactly: jet-black hair color, no hair accessories.
+Plain off-white studio background, soft even front light.
+Same image. Change only: Sia's hair becomes chin length tied in two round buns, the same style as Haru (keep her black hair). Keep the same framing.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.

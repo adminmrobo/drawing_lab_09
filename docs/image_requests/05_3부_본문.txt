@@ -1,0 +1,53 @@
+# 구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 그림 요청 05_3부_본문
+첨부할 참고 그림: haru_anime_base.png, haru_sheet.png, moa_anime_base.png, moa_sheet.png, sia_anime_base.png, sia_sheet.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## s3_1_opposite.webp  (3부 1단계 본문 · 03_villain.html · 최종 1200×675 WebP)
+설명: 주인공 하루와 정반대형 빌런 모아가 마주 선 그림 — 하루는 양쪽 번으로 단정하게 묶은 머리, 모아는 풀어 헤친 비대칭의 뾰족한 머리(흰 리본과 머리띠는 그대로)
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: two adults facing each other on a small stage, upper body.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color. Friendly smile.
+Person 2: Moa (adult intern in her twenties, ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse. Hairstyle: shoulder-to-chest length, worn loose, messy with many flyaway strands, clearly asymmetric (side-swept parting, one side longer), spiky, sharp-edged silhouette. Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color. Confident smirk (playful villain role).
+Bright laboratory stage, soft spotlight.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## s3_2_mirror.webp  (3부 2단계 본문 · 03_villain.html · 최종 1200×675 WebP)
+설명: 거울형 빌런 비교 — 왼쪽은 단정한 양쪽 번의 하루, 오른쪽은 같은 길이로 묶었지만 흐트러지고 비대칭이며 끝이 뾰족한 모아(흰 리본·머리띠는 그대로)
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: two bust portraits side by side, same framing.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 2: Moa (adult intern in her twenties, ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse. Hairstyle: chin-to-shoulder length, fully tied up, messy with many flyaway strands, clearly asymmetric (side-swept parting, one side longer), spiky, sharp-edged silhouette. Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color. Her hair is tied in two buns like the heroine, but messy and asymmetric.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## s3_3_weight.webp  (3부 3단계 본문 · 03_villain.html · 최종 1200×675 WebP)
+설명: 원경 장면 — 언덕 위 멀리 선 하루와 빌런 모아가 거의 그림자처럼 보이는데, 둥근 번 두 개와 뾰족한 머리 실루엣만으로 둘이 구별되는 그림
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: wide far shot, two small figures on a hill facing each other, backlit.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 2: Moa (adult intern in her twenties, ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse. Hairstyle: chin-to-shoulder length, fully tied up, messy with many flyaway strands, clearly asymmetric (side-swept parting, one side longer), spiky, sharp-edged silhouette. Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color.
+Their outlines differ clearly: two round buns versus a spiky asymmetric outline.
+Sunset hill set, backlight, the figures are almost silhouettes.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## s3_4_rival.webp  (3부 4단계 본문 · 03_villain.html · 최종 1200×675 WebP)
+설명: 세 사람이 나란히 선 배역 사진 — 가운데 주인공 하루(양쪽 번), 왼쪽 라이벌 시아(단정한 하이 포니테일), 오른쪽 빌런 모아(흐트러진 뾰족한 머리)
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: three adults standing side by side, upper body, cast photo.
+Person 1: Sia (adult intern in her twenties, jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar. Hairstyle: long (to the waist), fully tied up, very neat and sleek, symmetric, rounded, soft silhouette. Keep her identity marks exactly: jet-black hair color, no hair accessories.
+Person 2: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 3: Moa (adult intern in her twenties, ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse. Hairstyle: chin-to-shoulder length, fully tied up, messy with many flyaway strands, clearly asymmetric (side-swept parting, one side longer), spiky, sharp-edged silhouette. Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color.
+Bright laboratory film set, white background.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.

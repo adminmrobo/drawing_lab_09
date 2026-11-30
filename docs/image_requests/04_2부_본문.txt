@@ -1,0 +1,49 @@
+# 구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 그림 요청 04_2부_본문
+첨부할 참고 그림: haru_anime_base.png, haru_sheet.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## s2_1_crowd.webp  (2부 1단계 본문 · 02_hero.html · 최종 1200×675 WebP)
+설명: 엑스트라 세 명(성인, 평범한 시장 손님 차림)이 나란히 선 그림 — 머리 길이는 짧은·중간·긴 머리로 다르지만 모두 차분하고 비슷한 느낌
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: three adults standing in a row, upper body.
+Character: three adult background extras in their twenties dressed as plain market shoppers (muted sweaters and coats), ordinary faces; hair: one short, one medium, one long, all loose, muted brown and gray colors
+Simple market street set inside a bright studio.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## s2_2_spot.webp  (2부 2단계 본문 · 02_hero.html · 최종 1200×675 WebP)
+설명: 시장 장면 — 차분한 머리의 엑스트라 세 명 사이에서 양쪽 번으로 단정하게 묶은 하루가 한눈에 들어오는 그림
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: market scene, the heroine walks in the middle between three background extras.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 2: three adult background extras in their twenties dressed as plain market shoppers (muted sweaters and coats), ordinary faces with plain loose hair
+Simple market street set inside a bright studio, daylight.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## s2_3_std.webp  (2부 3단계 본문 · 02_hero.html · 최종 1200×675 WebP)
+설명: 같은 시장 장면 두 장 — 왼쪽은 엑스트라 머리 길이가 제각각이라 주인공의 긴 머리가 묻히고, 오른쪽은 엑스트라가 모두 풀린 머리라 주인공의 묶은 번이 바로 보이는 비교 그림
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: two market scenes side by side. Left: extras with very different hair lengths, the heroine has long loose hair and blends in. Right: all extras wear loose hair, the heroine wears two neat tied buns and stands out.
+Character: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## s2_4_silhouette.webp  (2부 4단계 본문 · 02_hero.html · 최종 1200×675 WebP)
+설명: 실루엣 테스트 그림 — 위 줄은 엑스트라 세 명과 하루를 검은 그림자로만, 아래 줄은 같은 인물을 색으로 칠한 그림. 그림자에서도 하루의 번 두 개가 동그랗게 보인다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: two rows. Top row: four solid black silhouettes (three extras and Haru) side by side on white. Bottom row: the same four people in color. Same pose and size for all.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 2: three adult background extras in their twenties dressed as plain market shoppers (muted sweaters and coats), ordinary faces
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.

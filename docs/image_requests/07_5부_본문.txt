@@ -1,0 +1,52 @@
+# 구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 그림 요청 07_5부_본문
+첨부할 참고 그림: jupanbot_ref_genspark_v0.png, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, fruitfly_sprites_6.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## s5_1_kmeans.webp  (5부 1단계 본문 · 05_ai_director.html · 최종 1200×675 WebP)
+설명: 편집실 책상 위의 배역 카드 일곱 장이 두 무리로 나뉜 그림 — 한쪽은 하루와 시아, 다른 쪽은 빌런 모아와 엑스트라 셋. 그 앞에서 고개를 갸웃하는 주판봇
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: editing room desk seen from above at an angle, seven blank picture cards sorted into two groups.
+Person 1: AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads) tilting its head
+Person 2: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 3: Sia (adult intern in her twenties, jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar. Hairstyle: long (to the waist), fully tied up, very neat and sleek, symmetric, rounded, soft silhouette. Keep her identity marks exactly: jet-black hair color, no hair accessories.
+Editing room with monitors, bright.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## s5_2_embed.webp  (5부 2단계 본문 · 05_ai_director.html · 최종 1200×675 WebP)
+설명: 편집실 모니터 두 대 — 왼쪽은 감독이 정한 배역 순서, 오른쪽은 AI가 정한 순서로 배역 카드가 놓였고, 시아의 카드만 다른 자리에 있어 시아가 놀란 얼굴로 화면을 본다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: two monitors side by side showing rows of blank cards; one card is in a different position on the right monitor.
+Character: Sia (adult intern in her twenties, jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar. Hairstyle: long (to the waist), fully tied up, very neat and sleek, symmetric, rounded, soft silhouette. Keep her identity marks exactly: jet-black hair color, no hair accessories. Surprised expression, looking at the screen.
+Editing room, bright.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## s5_3_sheet.webp  (5부 3단계 본문 · 05_ai_director.html · 최종 600×900 WebP)
+설명: 하루의 헤어 시트 아홉 장(세 줄 × 셋) — 같은 얼굴·같은 옷·같은 미소에서 묶음만 풀린 머리부터 단단히 묶은 머리까지 바뀌고, 장마다 작은 뒷모습 원형 확대가 붙은 시트
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: 3 by 3 grid of bust portraits, identical framing; each portrait has a small round inset showing the back of the head.
+Character: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Change ONLY how much the hair is tied, from fully loose (top-left) to fully tied (bottom-right), in even steps. Keep face, outfit, calm smile, identity marks.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.
+
+## s5_4_prob.webp  (5부 4단계 본문 · 05_ai_director.html · 최종 1200×675 WebP)
+설명: 헤어 시트 아홉 장 가운데 두 장에 빨간 동그라미가 쳐진 그림 — 한 장은 번이 하나뿐이고, 한 장은 표정이 달라졌다. 그 옆에서 초파리가 확대경으로 확인 중
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described (bare shoulders are acceptable, nothing more revealing).
+Layout: a 3 by 3 hairstyle sheet pinned on a board, two of the nine pictures circled in red; the fruit fly checks them with a magnifying glass.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Hairstyle: chin-to-shoulder length, fully tied up, neat, symmetric, rounded, soft silhouette. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 2: the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings)
+In one circled picture only one bun is drawn, in the other the expression is different.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character.

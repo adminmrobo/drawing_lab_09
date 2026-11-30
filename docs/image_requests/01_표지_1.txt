@@ -1,0 +1,74 @@
+# 구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 — 그림 요청 01_표지_1
+첨부할 참고 그림: doctor_sheet.png, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, jupanbot_ref_genspark_v0.png, fruitfly_sprites_6.png, pixel_style_ref_prev_cover.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## cover_index.webp  (목차 표지 · index.html · 최종 1600×900 WebP)
+설명: 연구실 촬영장 · 카메라·조명 앞에 선 하루·시아·모아와 감독 의자의 박사, 카메라를 든 주판봇, 가발 받침대 옆의 초파리 — 픽셀풍 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: a bright laboratory turned into a small drama film set: a director's chair, a camera on a tripod, soft-box lights, a row of wig stands with different hairstyles; the cast stands in front of the camera
+Characters:
+  the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie;
+  Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.;
+  Sia (adult intern in her twenties, jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar Keep her identity marks exactly: jet-black hair color, no hair accessories.;
+  Moa (adult intern in her twenties, ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color.;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads);
+  the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings).
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: cheerful first day of shooting
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_01.webp  (1부 표지 · 01_audition.html · 최종 1600×900 WebP)
+설명: 연구실 오디션장 · 카메라 앞에 선 하루·시아·모아와 점수판을 든 초파리 — 픽셀풍 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: an audition corner in the laboratory: three actresses stand in a row in front of a camera; the fruit fly holds up a small blank score board; a measuring tape on the floor
+Characters:
+  Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.;
+  Sia (adult intern in her twenties, jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar Keep her identity marks exactly: jet-black hair color, no hair accessories.;
+  Moa (adult intern in her twenties, ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color.;
+  the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings);
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads).
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: curious, fresh
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_02.webp  (2부 표지 · 02_hero.html · 최종 1600×900 WebP)
+설명: 연구실 시장 세트 · 엑스트라 세 명 사이를 걷는 주인공 하루와 카메라를 든 주판봇 — 픽셀풍 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: a small market street set built inside the bright laboratory (fruit boxes, awnings); three background extras with plain loose hair; the heroine Haru with two neat buns walks through the middle; AbaBot films
+Characters:
+  Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.;
+  three adult background extras in their twenties dressed as plain market shoppers (muted sweaters and coats), ordinary faces;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads);
+  the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie.
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: lively, the heroine stands out
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_03.webp  (3부 표지 · 03_villain.html · 최종 1600×900 WebP)
+설명: 연구실 무대 · 마주 선 주인공 하루와 빌런 분장의 모아, 그 사이의 초파리 — 픽셀풍 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: a stage in the laboratory split by a soft light line; on the left Haru (two neat buns, smiling), on the right Moa in villain styling (messy, asymmetric, spiky hair) with a playful smirk; the fruit fly floats between them holding blank cards
+Characters:
+  Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.;
+  Moa (adult intern in her twenties, ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color.;
+  the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings);
+  Sia (adult intern in her twenties, jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar Keep her identity marks exactly: jet-black hair color, no hair accessories..
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: dramatic but bright and playful
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
