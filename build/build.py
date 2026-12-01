@@ -23,7 +23,8 @@ CHARREPO = "https://github.com/adminmrobo/fruitfly-lab-expressions"
 SERIES = "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편"
 E = html.escape
 PARTS = [P1, P2, P3, P4, P5, P6]
-ALT = {}
+from img_notes import ACTUAL, RESULT
+ALT = dict(ACTUAL)
 
 CH = {
  "doctor": ("박사", "감독 · 해설. 배역의 연출 의도를 정하고 결과를 해석한다. 짙은 머리의 흰 줄, 굵은 눈썹, 청록 사각 안경"),
@@ -172,6 +173,7 @@ def nav(links, pre=""):
     return f'<nav class="top"><div class="row"><a class="logo" href="{pre}index.html">구조 먼저 그리기 <i>· 헤어 캐스팅 편</i></a><div class="links">{a}</div></div></nav>\n'
 
 def cover(key, cap, cast, pre=""):
+    cap = ALT.get(key, cap)
     if has_img(key):
         return f'<div class="cover"><div class="frame" data-img="{key}"><img class="art" src="{pre}assets/img/{key}.webp" alt="{E(cap)}" width="1600" height="900" fetchpriority="high" decoding="async"></div></div>\n'
     # 그림이 오기 전 픽셀 대체 표지: 네모 격자 + 픽셀 얼굴 표정 카드 + 픽셀 캐릭터
@@ -342,8 +344,7 @@ def make_section(P, pre=""):
 <div class="pair"><div class="promptbox"><b>A — 이 페이지 그림을 만드는 프롬프트</b><p class="hint">첨부: {E(att)}</p><pre>{E(A)}</pre><button type="button" class="btn copy">복사하기</button></div>
 <div>{art(t['key'], PROMPTS[t['key']][3], ar, "A 결과 — Genspark로 만든 그림", pre)}</div></div>
 <div class="pair"><div class="promptbox"><b>{E(t['b_title'])}</b><p class="hint">첨부: {E(att)}</p><pre>{E(B)}</pre><button type="button" class="btn copy">복사하기</button></div><div>{art(t['b_key'], PROMPTS[t['b_key']][3], ar, "B 결과", pre)}</div></div>
-<h4>결과에서 확인할 것</h4><ol>{chk}</ol>{tip}</div>"""
-    out += resbox(MAKE[P["no"]][0]["res"])
+<h4>결과에서 확인할 것</h4><ol>{chk}</ol>{tip}{resbox(RESULT.get(t['key'], t['res']))}</div>"""
     return out + "</div></section>"
 
 FLOW = [
@@ -414,7 +415,7 @@ def build_index():
 <li><b>처음부터 차례로</b>(권장): 부마다 실험을 눌러 보며 25~35분, 전체 4시간 안팎입니다.</li>
 <li><b>앞 편을 안 봤다면</b>: 바로 읽어도 됩니다. 낱말은 다시 설명합니다. 표정 시트와 감정 세기는 <a href="{INT_SITE}">08 감정 세기 편</a>, 참고 그림 묶기는 <a href="{UNSUP_SITE}">07 비지도학습 편</a>, 빛·확산 모델 기초는 <a href="{FIRST_SITE}">구조 먼저 보는 캐릭터 그리기 연구실</a>에 있습니다.</li>
 <li><b>그림 설계가 급하다면</b>: 1부 → 2부 2단계 → 3부 → 6부. <b>AI 헤어 시트가 급하다면</b>: 1부 4단계 → 5부 3·4단계 → 7부 헤어 문장 공방.</li>
-<li>부마다 <b>프롬프트로 직접 만들어 보기 2개</b>가 있습니다. 그림은 Genspark로 만들어 싣습니다(그림이 오기 전에는 '그림 준비 중' 자리로 둡니다).</li>
+<li>부마다 <b>프롬프트로 직접 만들어 보기 2개</b>가 있습니다. A·B 그림은 Genspark로 실제로 만든 결과이고, 무엇이 달라졌는지(또는 달라지지 않았는지) 그대로 적었습니다.</li>
 <li>각 부 끝의 <b>평가단 채점</b>은 이야기 속 예시 점수입니다. 확인 퀴즈와 실전 연습장 미션으로 스스로 점검하세요.</li></ul></div></div></section>
 <section id="hairmap"><div class="wrap"><h2>헤어 지도 — 견본 11종과 배역</h2>
 <p class="muted">다섯 축 가운데 두 축을 골라 헤어를 점으로 찍었습니다. 축을 바꾸면 가까워 보이던 헤어가 멀어지기도 합니다. 헤어를 고르면 그 좌표의 머리 모양을 그려 줍니다.</p>
@@ -441,7 +442,7 @@ def build_index():
 <section id="source"><div class="wrap"><h2>원리와 출처</h2>
 <p>사용자가 모은 헤어 베리에이션 시트·표정 시트 참고 그림과 '앞머리 블록부터 그리는 헤어 10단계' 튜토리얼에서 원리만 가져왔습니다. 얼굴·옷을 고정하고 머리 하나만 바꾸는 시트 형식, 정면에서 숨는 정보를 보이는 뒷모습 원형 확대, 덩어리를 먼저 잡고 가닥을 나누는 순서입니다. 참고 그림의 캐릭터·그림·문장은 옮기지 않았고, 유명 작품 캐릭터의 디자인도 쓰지 않았습니다. 모든 그림은 연구실 캐릭터로 새로 만듭니다.</p>
 <p>다섯 축과 점수, 군중 중심·눈에 띔 경계·거리 띠·실루엣 무게·묶음 문턱, 예시 AI의 머리색 무게는 이 편이 원리를 보이려고 만든 예시 모형입니다. k-평균은 MacQueen(1967)·Lloyd(1982), 최근접 이웃은 Cover·Hart(1967), 흩어짐을 고려한 거리는 Mahalanobis(1936), 그림 임베딩은 Radford 외(2021), 잠재 공간 보간은 White(2016), 형태 언어와 실루엣은 Bancroft(2006)를 참고해 쉽게 풀었습니다. AI 부분 수정과 캐릭터 일관성은 Rombach 외(2022), Ruiz 외(2023)를 참고했습니다.</p>
-<p>실험의 머리 그림은 모두 페이지 안에서 좌표로 직접 계산해 그립니다. 그림 60장(표지 8장은 16비트 RPG 픽셀풍, 본문 20·직접 만들기 24·실패 8장은 애니풍)의 Genspark 요청문은 저장소 docs/의 zip에 있습니다. 그림이 오기 전에는 '그림 준비 중' 자리로 두며, 페이지와 실험은 그림 없이도 모두 동작합니다.</p></div></section>
+<p>실험의 머리 그림은 모두 페이지 안에서 좌표로 직접 계산해 그립니다. 그림 60장(표지 8장은 16비트 RPG 픽셀풍, 본문 20·직접 만들기 24·실패 8장은 애니풍)은 Genspark(gpt-image-2)로 만들었고, 요청문은 저장소 docs/의 zip에 있습니다. 요청과 다르게 나온 그림은 설명을 실제 그림에 맞춰 적었고, 직접 만들기의 '실제 결과'에 A·B 차이를 그대로 기록했습니다. 실험은 그림 없이도 모두 동작합니다.</p></div></section>
 """
     s += kg_block("index", [P["file"] for P in PARTS] + ["practice/index.html"])
     s += footer()
