@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "index.html", "en": "index.en.html", "zh": "index.zh.html", "ja": "index.ja.html", "uz": "index.uz.html", "ru": "index.ru.html", "vi": "index.vi.html"}, "cur": "zh", "auto": true, "key": "drawing_lab_09_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>结构先画 研究室 09 · 发型选角篇 第7部 — 实战练习场</title>
+<meta name="description" content="亲自运营四个工作台：选角板（按角色制作发型坐标）、黑化剪辑室（猜中间发型的样本名称）、发型提示语工坊（组装 AI 发型表的提示语）、诊断台（猜失败原因），同时练习第1～6部。">
+<meta property="og:type" content="article"><meta property="og:title" content="结构先画 研究室 09 · 发型选角篇 第7部 — 实战练习场"><meta property="og:description" content="亲自运营四个工作台：选角板（按角色制作发型坐标）、黑化剪辑室（猜中间发型的样本名称）、发型提示语工坊（组装 AI 发型表的提示语）、诊断台（猜失败原因），同时练习第1～6部。">
+<meta property="og:image" content="https://adminmrobo.github.io/drawing_lab_09/assets/og/og_07.jpg"><meta property="og:url" content="https://adminmrobo.github.io/drawing_lab_09/practice/index.html"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Ahn Sangsun">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/lab.css">
+<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans SC",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
+<body data-root="../">
+<div id="prog"></div>
+<nav class="top"><div class="row"><a class="logo" href="../index.html">结构先画 <i>· 发型选角篇</i></a><div class="links"><a href="#casting">选角板</a><a href="#darkroom">黑化剪辑室</a><a href="#workshop">工坊</a><a href="#desk">诊断台</a><a href="#wrap">总结</a></div></div></nav>
+<div class="cover"><div class="frame" data-img="cover_07"><img class="art" src="../assets/img/cover_07.webp" alt="研究室拍摄现场练习台 · 实战练习场" width="1600" height="900" fetchpriority="high" decoding="async"></div></div>
+<header class="hero"><div class="wrap"><span class="kicker">第7部 · 最后一章</span><h1>实战练习场</h1>
+<p class="lead">亲自运营四个工作台。<span style="color:var(--green)">绿色操作板</span>是给定的环境（角色·场景·请求），<span style="color:var(--blue)">蓝色操作板</span>是你的决定。任务必须亲自操作才能判定。</p>
+<p class="byline">撰文 · 安尚善（M-Robo 公司 CEO） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">作者简介</a> · 2026-12-01 · v1.0</p></div></header>
+<section id="practice"><div class="wrap">
+<div class="tabs" role="tablist"><button type="button" data-t="casting">选角板</button><button type="button" data-t="darkroom">黑化剪辑室</button><button type="button" data-t="workshop">发型提示语工坊</button><button type="button" data-t="desk">诊断台</button></div>
+<div class="scene" id="casting"><h2>选角板 — 按角色制作发型坐标</h2><div class="box"><b>情境</b> — 给出角色。移动五个轴，让判定表全部为“符合”。初始发型是群众中心（群众演员平均）。右侧是作为基准的主角和群众演员。</div>
+<div class="panel"><div class="ph"><b>操作板</b><small>绿色 = 给定环境 · 蓝色 = 你的决定</small></div>
+<div class="ctrl ctl-env"><label>角色 <select name="role"><option value="hero" selected>主角 · Haru</option><option value="vopp">相反型反派 · Moa</option><option value="vmir">镜像型反派 · Moa</option><option value="rival">竞争对手 · Sia</option></select></label></div><div class="ctrl ctl-me"><label>长度（短 0 ~ 长 1） <input type="range" name="a0" min="0" max="1" step="0.05" value="0.5"></label><label>束起（散开 0 ~ 束起 1） <input type="range" name="a1" min="0" max="1" step="0.05" value="0.3"></label><label>整齐（凌乱 0 ~ 利落 1） <input type="range" name="a2" min="0" max="1" step="0.05" value="0.6"></label><label>对称（不对称 0 ~ 对称 1） <input type="range" name="a3" min="0" max="1" step="0.05" value="0.6"></label><label>轮廓（圆润 0 ~ 尖锐 1） <input type="range" name="a4" min="0" max="1" step="0.05" value="0.3"></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>任务</h4><ol class="missions"><li>匹配主角 — 距群众中心 0.7 以上，圆润轮廓</li><li>匹配镜像型反派 — 与主角至少保留 2 个相同的轴</li><li>四个角色各匹配一次</li></ol></div>
+<p class="muted">复习所学：<a href="../02_hero.html#s2">第2部第2步 显眼度</a> · <a href="../03_villain.html#s2">第3部第2步 镜像型</a> · <a href="../03_villain.html#s4">第3部第4步 距离带</a></p></div>
+<div class="scene" id="darkroom"><h2>黑化剪辑室 — 猜中间发型的样本名称</h2><div class="box"><b>情境</b> — 选择黑化比例 t，即可得到该镜头的发型坐标。在 11 种样本中选出最接近的发型，告诉化妆组。</div>
+<div class="panel"><div class="ph"><b>操作板</b><small>绿色 = 给定环境 · 蓝色 = 你的决定</small></div>
+<div class="ctrl ctl-env"><label>黑化比例 t <select name="t"><option value="0.25" selected>0.25</option><option value="0.5">0.5</option><option value="0.75">0.75</option><option value="1">1</option></select></label></div><div class="ctrl ctl-me"><div class="hopts" style="width:100%"></div></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>任务</h4><ol class="missions"><li>连续猜中 3 次</li><li>在三个以上的 t 值上猜中</li><li>共猜中 5 次</li></ol></div>
+<p class="muted">复习所学：<a href="../04_darkening.html#s1">第4部第1步 线性插值</a> · <a href="../04_darkening.html#s2">第4部第2步 最近邻</a></p></div>
+<div class="scene" id="workshop"><h2>发型提示语工坊 — 组装 AI 发型提示语</h2><div class="box"><b>情境</b> — 按请求情境组装发型提示语。根据情境放入固定句子·角色封面·张数·背影放大·禁止句，并且只选择一个要改变的轴。</div>
+<div class="panel"><div class="ph"><b>操作板</b><small>绿色 = 给定环境 · 蓝色 = 你的决定</small></div>
+<div class="ctrl ctl-env"><label>请求情境 <select name="job"><option value="sheet">发型表九张</option><option value="role">反派造型一张</option><option value="scene">黑化五个镜头</option></select></label></div><div class="ctrl ctl-me"><label>角色 <select name="who"><option value="haru" selected>Haru</option><option value="sia">Sia</option><option value="moa">Moa</option></select></label><label>改变的一个轴 <select name="ax"><option value="0">长度</option><option value="1" selected>束起</option><option value="2">整理</option><option value="3">对称</option><option value="4">轮廓</option></select></label><label>张数 <select name="n"><option value="1">1 张</option><option value="5">5 张</option><option value="9">9 张</option></select></label><label><input type="checkbox" name="fix"> 固定句子（脸·衣服·表情·光·构图）</label><label><input type="checkbox" name="mk"> 角色封面句</label><label><input type="checkbox" name="back"> 背影圆形放大</label><label><input type="checkbox" name="neg"> 禁止句（文字·校服·显得年轻）</label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"><div class="promptbox"><b>组装好的发型提示语</b><pre aria-live="polite"></pre><button type="button" class="btn copy">复制</button></div></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>任务</h4><ol class="missions"><li>完成发型表九张的提示语</li><li>用束起轴完成发型表提示语</li><li>完成三种请求情境的全部提示语</li></ol></div>
+<p class="muted">复习所学：<a href="../05_ai_director.html#s3">第5部第3步 单轴表</a> · <a href="../01_audition.html#s4">第1部第4步 封面</a> · <a href="../04_darkening.html#s3">第4部第3步 五个镜头</a></p></div>
+<div class="scene" id="desk"><h2>诊断台 — 猜原因</h2><div class="box"><b>情境</b> — 发型选角失败的症状会逐一出现。请选出原因。顺序：① 轴评分 → ② 固定值 → ③ 距离设计 → ④ 重量·轮廓 → ⑤ 表·插值。</div>
+<div class="panel"><div class="ph"><b>操作板</b><small>绿色 = 给定环境 · 蓝色 = 你的决定</small></div>
+<div class="ctrl ctl-env"><span class="hint">环境：症状随机出现。</span></div><div class="ctrl ctl-me"><div style="width:100%"><p class="sym" style="font-weight:600"></p><div class="opts deskopts"></div></div></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>任务</h4><ol class="missions"><li>连续 3 次正确</li><li>8 种原因各至少猜中一次</li><li>不出错，猜中 5 次</li></ol></div>
+<p class="muted">复习所学：<a href="../06_failure_lab.html#s1">第6部 诊断顺序</a> · <a href="../06_failure_lab.html#fails">第6部 八种失败</a></p></div>
+</div></section>
+<section id="wrap"><div class="wrap"><h2>总结 — 把四个工作台连成一体</h2>
+<div class="box"><p>在选角板定下的坐标，会成为黑化剪辑室的起点与终点。在剪辑室选出的样本名称会进入工坊的发型提示语，诊断台中猜错的原因大多是前三个工作台中某一环缺失。</p>
+<p><b>用真实画面继续</b> — ① 把角色平时的发型用五个轴记录，并把封面定为固定值。② 在选角板定下角色发型，确认距离。③ 在发型提示语工坊组装提示语，放入图像生成 AI（基准一张 → 其余附上该图逐张生成）。④ 用各部的“在结果中确认的事项”与第6部诊断顺序检查生成的图。</p>
+<p class="hint">注意：本练习场的基准值（显眼 0.7、距离带、同轴 ±0.1、11 种样本）是为说明原理的示例。实际作品与工具各不相同。</p></div>
+<div class="next"><a href="../06_failure_lab.html">← 第6部 失败案例实验室</a><a href="../index.html">返回目录 →</a></div></div></section>
+<section id="kg"><div class="wrap"><h2>知识索引 — 本页词语查找</h2>
+<p class="muted">收集了本页出现的概念、方法、比喻和用途。可以搜索，并通过&#x27;查看说明&#x27;回到正文。</p><div id="kg-mount"></div></div></section>
+<section id="export"><div class="wrap"><h2>下载本体·文献包</h2>
+<p class="muted">把知识索引连同出处一起下载为文件。文献管理用 BibTeX·RIS，本体编辑用 Turtle，图形工具用 CSV，合并多个页面用 kg.json。</p><div id="export-mount"></div></div></section>
+<script type="application/json" id="kg-raw">{"version": "1.3", "page": "practice_index", "series": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편", "nodes": [{"id": "lab:application/practice", "type": "Application", "label": {"ko": "실전 연습장", "en": "Practice set", "zh": "实战练习场"}, "page": "practice/index.html", "anchor": "#casting", "definition": {"ko": "캐스팅 보드·흑화 편집실·헤어 문장 공방·진단 데스크", "zh": "选角板·黑化剪辑室·发型提示语工坊·诊断台"}, "source": "lab:work/structure_first_drawing_09"}], "edges": []}</script>
+<script type="application/ld+json" id="kg-ld">{"@context": {"@vocab": "urn:lab:", "skos": "http://www.w3.org/2004/02/skos/core#", "schema": "https://schema.org/"}, "@graph": [{"@id": "urn:lab:application/practice", "@type": "Application", "skos:prefLabel": [{"@value": "실전 연습장", "@language": "ko"}, {"@value": "Practice set", "@language": "en"}], "skos:definition": "캐스팅 보드·흑화 편집실·헤어 문장 공방·진단 데스크", "schema:url": "https://adminmrobo.github.io/drawing_lab_09/practice/index.html#casting"}]}</script>
+<script type="application/json" id="refs-csl">[{"id": "hair_sheets_2026", "title": "헤어 베리에이션 시트·표정 시트 참고 그림 모음(사용자 수집, 18장)과 '앞머리 블록부터 그리는 10단계' 튜토리얼", "author": "웹 공개 그림(작가 미상 포함)", "year": 2026, "note": "얼굴·옷을 고정하고 머리만 바꾸는 시트 형식, 뒷모습 원형 확대, 머리 덩어리 → 가닥 순서의 원리만 참고. 그림·캐릭터는 옮기지 않음."}, {"id": "macqueen_1967_kmeans", "title": "Some methods for classification and analysis of multivariate observations", "author": "James MacQueen", "year": 1967, "note": "Proc. 5th Berkeley Symposium, 281-297 — k-평균 군집"}, {"id": "lloyd_1982", "title": "Least squares quantization in PCM", "author": "Stuart P. Lloyd", "year": 1982, "note": "IEEE Trans. Information Theory 28(2), 129-137 — '나누기 → 평균으로 옮기기' 반복"}, {"id": "cover_hart_1967_knn", "title": "Nearest neighbor pattern classification", "author": "Thomas Cover, Peter Hart", "year": 1967, "note": "IEEE Trans. Information Theory 13(1), 21-27 — 최근접 이웃"}, {"id": "mahalanobis_1936", "title": "On the generalised distance in statistics", "author": "P. C. Mahalanobis", "year": 1936, "note": "Proc. National Institute of Sciences of India 2, 49-55 — 흩어짐을 고려한 거리"}, {"id": "radford_2021_clip", "title": "Learning Transferable Visual Models From Natural Language Supervision", "author": "Alec Radford et al.", "year": 2021, "note": "ICML 2021. arXiv:2103.00020 — 그림과 글을 같은 숫자 공간(임베딩)에 놓는 모델"}, {"id": "white_2016_slerp", "title": "Sampling Generative Networks", "author": "Tom White", "year": 2016, "note": "arXiv:1609.04468 — 생성 모델의 잠재 공간에서 두 점 사이 보간"}, {"id": "rombach_2022_ldm", "title": "High-Resolution Image Synthesis with Latent Diffusion Models", "author": "Robin Rombach et al.", "year": 2022, "note": "CVPR 2022. arXiv:2112.10752 — 글 지시로 그림을 만드는 확산 모델(부분 수정 포함)"}, {"id": "ruiz_2023_dreambooth", "title": "DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation", "author": "Nataniel Ruiz et al.", "year": 2023, "note": "CVPR 2023. arXiv:2208.12242 — 여러 그림에서 같은 캐릭터를 지키는 문제"}, {"id": "bancroft_2006", "title": "Creating Characters with Personality", "author": "Tom Bancroft", "year": 2006, "note": "Watson-Guptill — 캐릭터 디자인의 형태 언어(둥근·네모·세모)와 실루엣"}, {"id": "prev_08", "title": "구조 먼저 그리기 연구실 08 · 감정 세기 편", "author": "안상선", "year": 2026, "note": "앞 편. 감정 × 세기와 표정 시트. https://adminmrobo.github.io/drawing_lab_08/"}, {"id": "prev_07", "title": "구조 먼저 그리기 연구실 07 · 비지도학습 편", "author": "안상선", "year": 2026, "note": "참고 그림 묶기와 군집. https://adminmrobo.github.io/drawing_lab_07/"}, {"id": "prev_series", "title": "구조 먼저 보는 캐릭터 그리기 연구실", "author": "안상선", "year": 2026, "note": "첫 시리즈. 구조·빛·주름 기초와 확산 모델 기초. https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/"}]</script>
+<script type="application/json" id="page-meta">{"title": "practice_index", "series": "先画结构 研究室 09 · 发型选角篇", "creator": [{"name": "안상선", "role": "author", "affiliation": "(주)M-Robo"}], "date": "2026-12-01", "version": "v1.0", "license": "캐릭터·그림 무단 사용 금지", "series_ko": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편", "language": ["zh"], "translationOf": "index.html"}</script>
+<footer><div class="wrap">
+<h3>出处·参考</h3>
+<div class="tbl"><table><thead><tr><th>#</th><th>资料</th><th>用在哪里</th></tr></thead><tbody><tr><td>[1]</td><td>网络公开图片（作者不详也包括在内）(2026). 发型变化图、表情图参考图集（用户收集，18 张）以及&#x27;从刘海块开始画的 10 步教程&#x27;</td><td>仅参考固定脸和服装只改变发型的表格形式、背影圆圈放大、从头发块到发丝的顺序原理。不转载图片和角色。</td></tr><tr><td>[2]</td><td>James MacQueen (1967). Some methods for classification and analysis of multivariate observations</td><td>Proc. 5th Berkeley Symposium, 281-297 — k-均值聚类</td></tr><tr><td>[3]</td><td>Stuart P. Lloyd (1982). Least squares quantization in PCM</td><td>IEEE Trans. Information Theory 28(2), 129-137 —&#x27;分配 → 移到平均值&#x27;的重复</td></tr><tr><td>[4]</td><td>Thomas Cover, Peter Hart (1967). Nearest neighbor pattern classification</td><td>IEEE Trans. Information Theory 13(1), 21-27 — 最近邻</td></tr><tr><td>[5]</td><td>P. C. Mahalanobis (1936). On the generalised distance in statistics</td><td>Proc. National Institute of Sciences of India 2, 49-55 — 考虑离散程度的距离</td></tr><tr><td>[6]</td><td>Alec Radford et al. (2021). Learning Transferable Visual Models From Natural Language Supervision</td><td>ICML 2021. arXiv:2103.00020 — 把图片和文字放进同一数字空间（嵌入）的模型</td></tr><tr><td>[7]</td><td>Tom White (2016). Sampling Generative Networks</td><td>arXiv:1609.04468 — 生成模型潜在空间中两点之间的插值</td></tr><tr><td>[8]</td><td>Robin Rombach et al. (2022). High-Resolution Image Synthesis with Latent Diffusion Models</td><td>CVPR 2022. arXiv:2112.10752 — 根据文字指令生成图片的扩散模型（包括局部修改）</td></tr><tr><td>[9]</td><td>Nataniel Ruiz et al. (2023). DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation</td><td>CVPR 2023. arXiv:2208.12242 — 在多张图片中保持同一角色的问题</td></tr><tr><td>[10]</td><td>Tom Bancroft (2006). Creating Characters with Personality</td><td>Watson-Guptill — 角色设计的形状语言（圆形、方形、三角形）与轮廓</td></tr><tr><td>[11]</td><td>安相善 (2026). 先画结构 研究室 08 · 情绪强度篇</td><td>前篇。情绪 × 强度与表情图。https://adminmrobo.github.io/drawing_lab_08/</td></tr><tr><td>[12]</td><td>安相善 (2026). 先画结构 研究室 07 · 无监督学习篇</td><td>参考图归类与聚类。https://adminmrobo.github.io/drawing_lab_07/</td></tr><tr><td>[13]</td><td>安相善 (2026). 先看结构画角色 研究室</td><td>第一系列。结构、光影、褶皱的基础与扩散模型基础。https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/</td></tr></tbody></table></div>
+<h3>示例值·说明用数字</h3>
+<p>头发五个轴（长度·束发·整齐·对称·轮廓）0~1 分数、样板发型 11 种以及角色（Haru·Sia·Moa·群众演员）的坐标、显眼的界线（0.7）、距离区间（0.4 · 0.9 · 1.5）、轮廓权重（3）、束发阈值（0.5）、示例 AI 的发色明暗与权重、一张图命中的概率（0.8~0.99）、评审团分数都只是为说明原理而设的示例值。实际的发型、作品、工具各不相同。实验图中的头发是页面中用坐标直接画的简单示意图。</p>
+<p>出场人物都是成年研究员（Haru·Sia·Moa 为 20 多岁，博士为 30 多岁的成年男性）。图中角色（包括群众演员）都是成年人，也不会画出像其他作品角色的图片。</p>
+<p>角色名称、设定和图片未经版权所有者安相善许可不得使用。角色图片：<a href="https://github.com/adminmrobo/fruitfly-lab-expressions">fruitfly-lab-expressions</a>。</p>
+<p>撰文 · 安尚善（M-Robo 公司 CEO） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">作者简介</a> · 2026-12-01 · v1.0</p>
+<p><a href="../index.html">目录</a> · <a href="../01_audition.html">第1部</a> · <a href="../02_hero.html">第2部</a> · <a href="../03_villain.html">第3部</a> · <a href="../04_darkening.html">第4部</a> · <a href="../05_ai_director.html">第5部</a> · <a href="../06_failure_lab.html">第6部</a> · <a href="../practice/index.html">第7部 实战练习场</a> · <a href="https://github.com/adminmrobo/drawing_lab_09">仓库</a></p>
+</div></footer>
+<script src="../assets/panels.js"></script>
+</body></html>
