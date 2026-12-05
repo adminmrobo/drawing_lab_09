@@ -1,0 +1,308 @@
+{
+ "en": {
+  "short": "Structure-First Drawing Lab 09 · Hair Casting",
+  "theme": "five-axis coordinates · the distance between hero and villain",
+  "stage": "a casting-audition runway",
+  "parts": [
+   "Part 1 Audition",
+   "Part 2 Hero",
+   "Part 3 Villain"
+  ],
+  "rules": {
+   "haru": [
+    "Write the hair on five axes (length, tied, neatness, symmetry, silhouette).",
+    "The hero stands far from the crowd average on one or two axes.",
+    "Recognizable from the silhouette alone."
+   ],
+   "sia": [
+    "The villain flips one of the hero's axes.",
+    "Light follows the role — cool light from below for the villain.",
+    "Sharp outline."
+   ],
+   "moa": [
+    "The rival is close to the hero, with one axis different.",
+    "Signature marks stay even when the role changes.",
+    "Change only one or two things per role: hair and clothes."
+   ]
+  },
+  "weak": [
+   "wrote the axis values as numbers",
+   "pinned the flipped axis to a single name",
+   "rewrote the signature marks for each role"
+  ],
+  "outfit": {
+   "haru": "white jacket — hero role",
+   "sia": "purple long coat — villain role",
+   "moa": "olive jacket — rival role"
+  },
+  "comments": {
+   "x1": "Fixed features all match. In Set 2 Moa's skirt rose above the knee, which hits the baseline.",
+   "x2": "Set 1 Sia misread a rule word. In Set 2 the villain's asymmetry came out properly.",
+   "x3": "Set 2 Sia fits her role best.",
+   "teacher": "The best case in this chapter. The AI drew 'flips one of the hero's axes' as an axe. When a word has two meanings, the AI can pick the wrong one. Writing it as a number — 'symmetry 0.2' — fixed it at once."
+  },
+  "actual": {
+   "s1_haru": "The hero with a scarf. The two-bun silhouette is clear",
+   "s1_sia": "Read 'flip an axis' as an axe — an axe floats over her hand. Her hair stays symmetrical",
+   "s1_moa": "Hair down, no ponytail. An apron and plaid bow tie appeared",
+   "s2_haru": "Almost the same as Set 1",
+   "s2_sia": "Black hair covers one eye, with cool light from below and behind",
+   "s2_moa": "A high side ponytail. The skirt got shorter, above the knee"
+  }
+ },
+ "zh": {
+  "short": "先画结构的绘画实验室 09 · 发型选角篇",
+  "theme": "五轴坐标 · 主角与反派的距离",
+  "stage": "选角试镜的T台",
+  "parts": [
+   "第1部 试镜",
+   "第2部 主角",
+   "第3部 反派"
+  ],
+  "rules": {
+   "haru": [
+    "用五个轴（长度、扎法、整齐度、对称、剪影）写发型。",
+    "主角在一两个轴上远离群众平均值。",
+    "只看剪影就认得出是谁。"
+   ],
+   "sia": [
+    "反派把主角的一个轴翻过来。",
+    "光也跟着角色走 — 反派是下方的冷光。",
+    "轮廓尖锐。"
+   ],
+   "moa": [
+    "对手和主角接近，只有一个轴不同。",
+    "角色变了，标志也要保留。",
+    "每个角色只改一两处：头发和衣服。"
+   ]
+  },
+  "weak": [
+   "用数字写出轴的值",
+   "把翻转的轴钉成一个名称",
+   "每个角色重新写一遍标志"
+  ],
+  "outfit": {
+   "haru": "白色外套 — 主角",
+   "sia": "紫色长大衣 — 反派",
+   "moa": "橄榄色外套 — 对手"
+  },
+  "comments": {
+   "x1": "固定特征全对。Moa第2组的裙子到了膝盖以上，触到基准线。",
+   "x2": "第1组Sia读错了规则里的词。第2组反派的不对称出来了。",
+   "x3": "第2组的Sia最像这个角色。",
+   "teacher": "这是本章最好的例子。AI把“flips one of the hero's axes（翻转主角的一个轴）”画成了斧头（axe）。一个词有两种意思时，AI可能选错。改成“对称度0.2”这样的数字，立刻就改对了。"
+  },
+  "actual": {
+   "s1_haru": "围着围巾的主角。两个发髻的剪影很清楚",
+   "s1_sia": "把“翻转轴（axis）”读成了斧头（axe），手上浮着一把斧头。头发仍然对称",
+   "s1_moa": "没扎马尾，头发散着。出现了围裙和格子领结",
+   "s2_haru": "和第1组几乎一样",
+   "s2_sia": "黑发盖住一只眼，冷光从下方和后方照来",
+   "s2_moa": "高高的侧马尾。裙子变短到膝盖以上"
+  }
+ },
+ "ja": {
+  "short": "構造からまず描く研究室 09 · ヘアキャスティング編",
+  "theme": "5つの軸の座標 · 主人公と悪役の距離",
+  "stage": "キャスティングオーディションのランウェイ",
+  "parts": [
+   "第1部 オーディション",
+   "第2部 主人公",
+   "第3部 悪役"
+  ],
+  "rules": {
+   "haru": [
+    "髪を5つの軸（長さ・結び・整い・対称・シルエット）で書く。",
+    "主人公は1〜2つの軸で群衆の平均から遠くに置く。",
+    "シルエットだけで誰か分かる。"
+   ],
+   "sia": [
+    "悪役は主人公の軸をひとつひっくり返す。",
+    "光も役に合わせる — 悪役は下からの冷たい光。",
+    "輪郭はとがらせる。"
+   ],
+   "moa": [
+    "ライバルは主人公に近く、軸ひとつだけ違う。",
+    "役が変わってもトレードマークは残す。",
+    "役ごとの違いは髪と服の1〜2か所だけ。"
+   ]
+  },
+  "weak": [
+   "軸の値を数字で書いた",
+   "ひっくり返す軸の名前をひとつに固定した",
+   "トレードマークを役ごとに書き直した"
+  ],
+  "outfit": {
+   "haru": "白いジャケット — 主人公役",
+   "sia": "紫のロングコート — 悪役",
+   "moa": "オリーブのジャケット — ライバル役"
+  },
+  "comments": {
+   "x1": "固定値はすべて合っています。モアの第2セットはスカートがひざ上になり、基準線にかかります。",
+   "x2": "第1セットのシアはルールの単語を読み違えました。第2セットで悪役の非対称がきちんと出ました。",
+   "x3": "第2セットのシアがいちばん役らしいです。",
+   "teacher": "この章いちばんの例です。「flips one of the hero's axes（主人公の軸をひとつ反転）」をAIは斧（axe）として描きました。単語に意味が2つあると、AIは違う方を選ぶことがあります。「対称0.2」のように数字で書いたらすぐ直りました。"
+  },
+  "actual": {
+   "s1_haru": "スカーフを巻いた主人公。お団子2つのシルエットがはっきりしている",
+   "s1_sia": "「軸（axis）を反転」を斧（axe）と読み、手の上に斧が浮いている。髪は対称のまま",
+   "s1_moa": "ポニーテールにせず髪を下ろした。エプロンとチェックの蝶ネクタイが出た",
+   "s2_haru": "第1セットとほぼ同じ",
+   "s2_sia": "黒髪が片目を隠し、下と後ろから冷たい光が当たる",
+   "s2_moa": "高いサイドポニーテール。スカートがひざ上まで短くなった"
+  }
+ },
+ "ru": {
+  "short": "Лаборатория рисования по структуре 09 · Кастинг причёсок",
+  "theme": "координаты по пяти осям · расстояние между героем и злодеем",
+  "stage": "подиум кастинга",
+  "parts": [
+   "Часть 1 Прослушивание",
+   "Часть 2 Герой",
+   "Часть 3 Злодей"
+  ],
+  "rules": {
+   "haru": [
+    "Описать причёску по пяти осям (длина, собранность, аккуратность, симметрия, силуэт).",
+    "Герой далёк от среднего по толпе на одной-двух осях.",
+    "Узнаётся по одному силуэту."
+   ],
+   "sia": [
+    "Злодей переворачивает одну из осей героя.",
+    "Свет следует роли — злодею холодный свет снизу.",
+    "Острый контур."
+   ],
+   "moa": [
+    "Соперник близок к герою, отличается одной осью.",
+    "Фирменные приметы остаются при смене роли.",
+    "Для роли менять только одно-два: причёску и одежду."
+   ]
+  },
+  "weak": [
+   "записали значения осей числами",
+   "закрепили имя одной переворачиваемой оси",
+   "переписали фирменные приметы для каждой роли"
+  ],
+  "outfit": {
+   "haru": "белый жакет — роль героя",
+   "sia": "фиолетовое длинное пальто — роль злодея",
+   "moa": "оливковый жакет — роль соперницы"
+  },
+  "comments": {
+   "x1": "Постоянные черты все верны. В наборе 2 юбка Моа поднялась выше колена — это задевает базовую линию.",
+   "x2": "В наборе 1 Сия неверно прочитала слово правила. В наборе 2 асимметрия злодея вышла как надо.",
+   "x3": "Сия в наборе 2 больше всех похожа на свою роль.",
+   "teacher": "Лучший пример главы. Фразу «flips one of the hero's axes» (перевернуть одну из осей героя) ИИ нарисовал как топор (axe). Если у слова два значения, ИИ может выбрать не то. Записали числом — «симметрия 0,2» — и сразу исправилось."
+  },
+  "actual": {
+   "s1_haru": "Герой в шарфе. Силуэт с двумя пучками отчётлив",
+   "s1_sia": "«Перевернуть ось (axis)» прочитано как топор (axe) — над рукой парит топор. Волосы симметричны",
+   "s1_moa": "Волосы распущены, хвоста нет. Появились фартук и клетчатая бабочка",
+   "s2_haru": "Почти как набор 1",
+   "s2_sia": "Чёрные волосы закрывают один глаз, холодный свет снизу и сзади",
+   "s2_moa": "Высокий боковой хвост. Юбка стала короче, выше колена"
+  }
+ },
+ "uz": {
+  "short": "Avval tuzilmani chizing · Laboratoriya 09 · Soch kastingi",
+  "theme": "besh o‘qli koordinata · qahramon va yovuz orasidagi masofa",
+  "stage": "kasting tinglovi podiumi",
+  "parts": [
+   "1-qism Tinglov",
+   "2-qism Qahramon",
+   "3-qism Yovuz"
+  ],
+  "rules": {
+   "haru": [
+    "Sochni besh o‘qda (uzunlik, bog‘langanlik, tartib, simmetriya, siluet) yozing.",
+    "Qahramon bir-ikki o‘qda olomon o‘rtachasidan uzoqda turadi.",
+    "Faqat siluetdan kimligi taniladi."
+   ],
+   "sia": [
+    "Yovuz qahramonning bitta o‘qini teskari qiladi.",
+    "Yorug‘lik ham rolga ergashadi — yovuzga pastdan sovuq yorug‘lik.",
+    "Kontur o‘tkir."
+   ],
+   "moa": [
+    "Raqib qahramonga yaqin, faqat bitta o‘qi farq qiladi.",
+    "Rol o‘zgarsa ham o‘ziga xos belgilar qoladi.",
+    "Har rolda faqat bir-ikki narsa o‘zgaradi: soch va kiyim."
+   ]
+  },
+  "weak": [
+   "o‘q qiymatlarini raqam bilan yozdik",
+   "teskari qilinadigan o‘q nomini bittaga mahkamladik",
+   "o‘ziga xos belgilarni har bir rol uchun qayta yozdik"
+  ],
+  "outfit": {
+   "haru": "oq kurtka — qahramon roli",
+   "sia": "binafsha uzun palto — yovuz roli",
+   "moa": "zaytun rang kurtka — raqib roli"
+  },
+  "comments": {
+   "x1": "O‘zgarmas belgilarning hammasi to‘g‘ri. 2-to‘plamda Moaning yubkasi tizzadan yuqoriga chiqdi — bu asosiy chiziqqa tegadi.",
+   "x2": "1-to‘plamda Sia qoida so‘zini noto‘g‘ri o‘qidi. 2-to‘plamda yovuzning nosimmetriyasi to‘g‘ri chiqdi.",
+   "x3": "2-to‘plamdagi Sia roliga eng mos.",
+   "teacher": "Bu bobning eng yaxshi misoli. «flips one of the hero's axes» (qahramonning bir o‘qini teskari qiladi) jumlasini AI bolta (axe) qilib chizdi. So‘zning ikki ma'nosi bo‘lsa, AI noto‘g‘risini tanlashi mumkin. «Simmetriya 0,2» kabi raqam bilan yozganda darhol tuzaldi."
+  },
+  "actual": {
+   "s1_haru": "Sharf o‘ragan qahramon. Ikki tugunchali siluet aniq",
+   "s1_sia": "«O‘qni (axis) teskari qilish»ni bolta (axe) deb o‘qib, qo‘li ustida bolta suzib turibdi. Soch simmetrik qolgan",
+   "s1_moa": "Dum yo‘q, soch yoyilgan. Fartuk va katakli bo‘yinbog‘ chiqdi",
+   "s2_haru": "1-to‘plam bilan deyarli bir xil",
+   "s2_sia": "Qora soch bir ko‘zni yopadi, pastdan va orqadan sovuq yorug‘lik",
+   "s2_moa": "Baland yon dum. Yubka tizzadan yuqorigacha qisqardi"
+  }
+ },
+ "vi": {
+  "short": "Vẽ cấu trúc trước · Phòng thí nghiệm 09 · Casting kiểu tóc",
+  "theme": "tọa độ năm trục · khoảng cách giữa nhân vật chính và phản diện",
+  "stage": "sàn diễn buổi thử vai",
+  "parts": [
+   "Phần 1 Thử vai",
+   "Phần 2 Nhân vật chính",
+   "Phần 3 Phản diện"
+  ],
+  "rules": {
+   "haru": [
+    "Viết kiểu tóc theo năm trục (độ dài, buộc, gọn gàng, đối xứng, bóng dáng).",
+    "Nhân vật chính đứng xa mức trung bình của đám đông ở một hai trục.",
+    "Chỉ nhìn bóng dáng đã nhận ra là ai."
+   ],
+   "sia": [
+    "Phản diện lật ngược một trục của nhân vật chính.",
+    "Ánh sáng cũng theo vai — phản diện là ánh sáng lạnh từ dưới.",
+    "Đường viền sắc nhọn."
+   ],
+   "moa": [
+    "Đối thủ gần nhân vật chính, chỉ khác một trục.",
+    "Đổi vai vẫn giữ dấu hiệu riêng.",
+    "Mỗi vai chỉ đổi một hai chỗ: tóc và quần áo."
+   ]
+  },
+  "weak": [
+   "ghi giá trị trục bằng con số",
+   "chốt tên trục bị lật thành một",
+   "viết lại dấu hiệu riêng cho từng vai"
+  ],
+  "outfit": {
+   "haru": "áo khoác trắng — vai chính",
+   "sia": "áo khoác dài tím — vai phản diện",
+   "moa": "áo khoác ô liu — vai đối thủ"
+  },
+  "comments": {
+   "x1": "Đặc điểm cố định đều đúng. Ở bộ 2, váy của Moa lên trên gối, chạm vào đường cơ sở.",
+   "x2": "Ở bộ 1, Sia đọc sai một từ trong quy tắc. Bộ 2 thì sự bất đối xứng của phản diện ra đúng.",
+   "x3": "Sia ở bộ 2 hợp vai nhất.",
+   "teacher": "Đây là ví dụ hay nhất của chương. AI đã vẽ “flips one of the hero's axes” (lật một trục của nhân vật chính) thành cái rìu (axe). Khi một từ có hai nghĩa, AI có thể chọn nhầm. Viết bằng số như “đối xứng 0,2” là sửa được ngay."
+  },
+  "actual": {
+   "s1_haru": "Nhân vật chính quàng khăn. Bóng dáng hai búi tóc rõ",
+   "s1_sia": "Đọc “lật trục (axis)” thành rìu (axe) — một cái rìu lơ lửng trên tay. Tóc vẫn đối xứng",
+   "s1_moa": "Không buộc đuôi ngựa, tóc xõa. Xuất hiện tạp dề và nơ caro",
+   "s2_haru": "Gần như bộ 1",
+   "s2_sia": "Tóc đen che một mắt, ánh sáng lạnh từ dưới và sau",
+   "s2_moa": "Đuôi ngựa lệch cao. Váy ngắn lên trên gối"
+  }
+ }
+}
