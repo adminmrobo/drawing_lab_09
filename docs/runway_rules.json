@@ -1,6 +1,6 @@
 {
  "title": "런웨이 — AI에게 건네는 드로잉 규칙 · 구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편",
- "version": "1.0",
+ "version": "1.1",
  "source": "https://adminmrobo.github.io/drawing_lab_09/runway.html",
  "baseline": [
   {
@@ -45,7 +45,7 @@
      "en_reinforced": "Fill the figure in black: the head silhouette alone must identify her."
     }
    ],
-   "final": "s2 (후보)",
+   "final": "s2",
    "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (a casting audition with a director's chair), soft daylight, a few audience silhouettes far in the background. Framing: full body, hair clearly visible.\nCharacter: Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes.\nOutfit: white hero jacket with a light blue scarf.\nPose: hero pose: standing tall, facing forward.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Describe the hair on five axes, each 0 to 1 (example values): length, tied, neatness, symmetry, silhouette size. Hero Haru: length 0.5, tied 0.9, neatness 0.8, symmetry 1.0, silhouette 0.7.\n2. The hero's hair is far from an average hairstyle on one or two axes (here: the two round buns make the silhouette instantly readable).\n3. Fill the figure in black: the head silhouette alone must identify her.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
   },
   "sia": {
@@ -72,7 +72,7 @@
      "en_reinforced": "Hair tips end in sharp points; the coat collar makes angular shapes."
     }
    ],
-   "final": "s2 (후보)",
+   "final": "s2",
    "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (a casting audition with a director's chair), soft daylight, a few audience silhouettes far in the background. Framing: full body, hair clearly visible.\nCharacter: Sia: woman in her twenties, long jet-black straight hair, no hair accessories, gray eyes, small silver earrings.\nOutfit: dark purple long coat with a high collar (villain role).\nPose: villain pose: turned sideways, looking back over the shoulder.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Villain Sia flips symmetry: her black hair is swept to one side, covering part of one eye (symmetry 0.2), neatness 0.9, length 1.0.\n2. Villain light: cool light from below and behind, deep shadows on the face; the hero would be lit warmly from above.\n3. Hair tips end in sharp points; the coat collar makes angular shapes.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
   },
   "moa": {
@@ -99,10 +99,69 @@
      "en_reinforced": "Each role changes only the hair styling and the jacket; face, eye color and height stay the same."
     }
    ],
-   "final": "s2 (후보)",
+   "final": "s2",
    "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (a casting audition with a director's chair), soft daylight, a few audience silhouettes far in the background. Framing: full body, hair clearly visible.\nCharacter: Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes.\nOutfit: olive jacket and long skirt (rival role).\nPose: rival pose: arms crossed, slight smile.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Rival Moa: close to the hero on four axes, different only in being tied: a high side ponytail (tied 0.8, side placement), neatness 0.8.\n2. Every role keeps the signature marks: Moa's white frilled headband and the ribbon on her LEFT side.\n3. Each role changes only the hair styling and the jacket; face, eye color and height stay the same.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
   }
  },
- "judging": {},
+ "judging": {
+  "s1": {
+   "haru": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "sia": {
+    "rules": [
+     "x",
+     "~",
+     "~"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "moa": {
+    "rules": [
+     "x",
+     "o",
+     "~"
+    ],
+    "fixed": "o",
+    "base": "~"
+   }
+  },
+  "s2": {
+   "haru": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "sia": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "moa": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "~"
+   }
+  }
+ },
  "note": "규칙 속 숫자는 예시값입니다."
 }

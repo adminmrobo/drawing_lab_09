@@ -1,4 +1,4 @@
-# 런웨이 — AI에게 건네는 드로잉 규칙 v1.0
+# 런웨이 — AI에게 건네는 드로잉 규칙 v1.1
 
 > 구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편 · 1관 마지막 장. 페이지: https://adminmrobo.github.io/drawing_lab_09/runway.html
 
@@ -27,7 +27,7 @@
    1세트: `Recognizable from the silhouette.`  
    2세트: `Fill the figure in black: the head silhouette alone must identify her.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
@@ -61,7 +61,7 @@ Not resembling any real person or famous character; no text, numbers or logos in
    1세트: `Sharp outline.`  
    2세트: `Hair tips end in sharp points; the coat collar makes angular shapes.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
@@ -95,7 +95,7 @@ Not resembling any real person or famous character; no text, numbers or logos in
    1세트: `Change only one or two things per role.`  
    2세트: `Each role changes only the hair styling and the jacket; face, eye color and height stay the same.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
