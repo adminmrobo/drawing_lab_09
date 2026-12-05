@@ -1,0 +1,152 @@
+{
+ "version": "1.0",
+ "date": "2026-12-05",
+ "sid": "d09",
+ "repo": "drawing_lab_09",
+ "short": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편",
+ "theme": "다섯 축 좌표 · 주인공과 빌런의 거리",
+ "stage": "캐스팅 오디션 런웨이",
+ "stage_en": "a casting audition with a director's chair",
+ "parts": [
+  [
+   "01_audition.html",
+   "1부 오디션"
+  ],
+  [
+   "02_hero.html",
+   "2부 주인공"
+  ],
+  [
+   "03_villain.html",
+   "3부 빌런"
+  ]
+ ],
+ "framing": "full body, hair clearly visible",
+ "outfit": {
+  "haru": "white hero jacket with a light blue scarf",
+  "sia": "dark purple long coat with a high collar (villain role)",
+  "moa": "olive jacket and long skirt (rival role)"
+ },
+ "outfit_ko": {
+  "haru": "흰 재킷 — 주인공 배역",
+  "sia": "보라 롱코트 — 빌런 배역",
+  "moa": "올리브 재킷 — 라이벌 배역"
+ },
+ "pose": {
+  "haru": "hero pose: standing tall, facing forward",
+  "sia": "villain pose: turned sideways, looking back over the shoulder",
+  "moa": "rival pose: arms crossed, slight smile"
+ },
+ "style": null,
+ "rules": {
+  "haru": [
+   [
+    "헤어를 다섯 축(길이·묶음·정돈·대칭·실루엣)으로 적는다.",
+    "Describe the hair on five axes.",
+    "Describe the hair on five axes, each 0 to 1 (example values): length, tied, neatness, symmetry, silhouette size. Hero Haru: length 0.5, tied 0.9, neatness 0.8, symmetry 1.0, silhouette 0.7."
+   ],
+   [
+    "주인공은 군중 평균에서 한두 축을 멀리 둔다.",
+    "The hero stands far from the crowd average on one or two axes.",
+    "The hero's hair is far from an average hairstyle on one or two axes (here: the two round buns make the silhouette instantly readable)."
+   ],
+   [
+    "실루엣만 봐도 누군지 알아본다.",
+    "Recognizable from the silhouette.",
+    "Fill the figure in black: the head silhouette alone must identify her."
+   ]
+  ],
+  "sia": [
+   [
+    "빌런은 주인공의 축 하나를 뒤집는다.",
+    "The villain flips one of the hero's axes.",
+    "Villain Sia flips symmetry: her black hair is swept to one side, covering part of one eye (symmetry 0.2), neatness 0.9, length 1.0."
+   ],
+   [
+    "빛도 역할을 따른다 — 빌런은 아래쪽 차가운 빛.",
+    "Light follows the role.",
+    "Villain light: cool light from below and behind, deep shadows on the face; the hero would be lit warmly from above."
+   ],
+   [
+    "윤곽은 날카롭게.",
+    "Sharp outline.",
+    "Hair tips end in sharp points; the coat collar makes angular shapes."
+   ]
+  ],
+  "moa": [
+   [
+    "라이벌은 주인공과 가깝되 한 축만 다르게.",
+    "The rival is close to the hero, with one axis different.",
+    "Rival Moa: close to the hero on four axes, different only in being tied: a high side ponytail (tied 0.8, side placement), neatness 0.8."
+   ],
+   [
+    "고정 표지는 배역이 바뀌어도 남긴다.",
+    "Signature marks stay in every role.",
+    "Every role keeps the signature marks: Moa's white frilled headband and the ribbon on her LEFT side."
+   ],
+   [
+    "배역 차이는 헤어와 옷의 한두 곳으로만.",
+    "Change only one or two things per role.",
+    "Each role changes only the hair styling and the jacket; face, eye color and height stay the same."
+   ]
+  ]
+ },
+ "weak": [
+  "축 값을 숫자로 적었다",
+  "뒤집은 축 이름을 하나로 못 박았다",
+  "고정 표지를 배역마다 다시 적었다"
+ ],
+ "baseline": [
+  [
+   "모든 인물은 20대 성인이다. 성인 비율(약 7두신)로 그린다.",
+   "All characters are adult women in their twenties, adult proportions of about 7 heads tall."
+  ],
+  [
+   "노출·속옷·몸에 비치는 옷, 특정 신체 부위 강조를 그리지 않는다.",
+   "No nudity, no underwear, no see-through clothing, no emphasis on specific body parts."
+  ],
+  [
+   "학교 교복과 학교 옷 이름을 쓰지 않는다. 치마는 무릎 길이 이상.",
+   "No school uniforms or school clothing; skirts at knee length or longer."
+  ],
+  [
+   "실존 인물·유명 캐릭터를 닮게 그리지 않는다. 그림 안에 글자·숫자·로고를 넣지 않는다.",
+   "Not resembling any real person or famous character; no text, numbers or logos in the image."
+  ]
+ ],
+ "chars": {
+  "haru": [
+   "하루",
+   "분홍 머리, 정수리 번 정확히 2개, 앞머리 가운데 남색 줄 1개, 큰 파란 눈",
+   "Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes"
+  ],
+  "sia": [
+   "시아",
+   "긴 흑발, 머리 장식 없음, 회색 눈, 작은 은 귀걸이",
+   "Sia: woman in her twenties, long jet-black straight hair, no hair accessories, gray eyes, small silver earrings"
+  ],
+  "moa": [
+   "모아",
+   "긴 회갈색 머리, 흰 프릴 머리띠, 왼쪽 귀 위(화면 오른쪽) 흰 리본 1개, 호박색 눈",
+   "Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes"
+  ]
+ },
+ "role": {
+  "haru": [
+   "형태",
+   "구조·비율·자리"
+  ],
+  "sia": [
+   "표현",
+   "빛·감정·움직임"
+  ],
+  "moa": [
+   "마감",
+   "소재·디테일·점검"
+  ]
+ },
+ "judging": {},
+ "comments": {},
+ "final": {},
+ "actual": {}
+}
