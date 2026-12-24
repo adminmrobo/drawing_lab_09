@@ -27,7 +27,7 @@ META = dict(repo="drawing_lab_09", series="구조 먼저 그리기 연구실 09 
  how="그림마다 완성 그림, 구조만, 겹쳐 보기를 나란히 놓았습니다. 주황 선은 바깥 윤곽, 초록 원은 묶은 덩어리, 빨간 점은 삐친 끝입니다. 빨간 점이 많을수록 흐트러져 보입니다.",
  note="삐친 끝은 윤곽 밖으로 눈에 띄게 나온 것만 셌습니다. 머리뼈는 얼굴 크기로 짐작한 자리입니다.",
  key=[("ten","바깥 윤곽"),("T","묶은 덩어리"),("con","삐친 끝"),("fold","머리카락 흐름"),("out","머리뼈")],
- guide_en="It is a hairstyle map: gray oval = skull, orange line = outer silhouette of the hair, green circles = tied buns, blue lines = hair flow, red dots = pointed stray tips sticking out.",foot=FT)
+ guide_en="It is a hairstyle map: gray oval = skull, orange line = only the outer boundary of the whole hair mass (not a strand), green circles = tied buns, blue lines = hair flow, red dots = pointed stray tips sticking out.",foot=FT)
 def spec(s,tip,top,chin,bun,lr): return [("길이",f"머리 길이의 {(tip-top)/(chin-top):.1f}배","정수리에서 가장 긴 끝까지입니다."),("묶음",bun,""),("삐친 끝",f"{sum(1 for x in s if x[0]=='dot')}개",""),("좌우",lr,"")]
 a=[("ell",308,228,108,164)]+cir(190,132,42)+cir(462,110,50)+P("ten","M310,62 C210,70 170,140 165,250 C175,400 150,500 60,600 C30,680 40,760 100,780","M310,62 C420,70 470,180 480,300 C510,420 560,480 590,640 C595,740 570,820 520,880")+P("fold","M290,95 C230,150 190,260 190,380 C170,520 100,600 80,720","M300,95 C350,140 390,220 380,330 C370,470 300,560 342,660","M430,220 C450,360 520,520 555,700","M285,95 C260,160 265,230 290,285")+dots("con",8,(62,775),(145,670),(345,662),(545,880))
 b=[("ell",290,262,128,196)]+P("ten","M310,67 C190,70 130,180 122,300 C108,400 115,470 190,497","M310,67 C430,70 490,200 500,330 C530,420 515,470 440,497")+P("fold","M255,105 C190,150 145,260 150,478","M255,105 C400,120 470,260 482,470","M255,105 C235,170 240,250 270,322","M255,105 C330,130 375,230 385,480")
@@ -53,8 +53,8 @@ dict(id="villain",key="st09_villain",img="m3_1a",name="빌런 모아 — 삐친 
  to="시아에게 씌우기",who=wig(SIA,"jet-black hair in two messy half-undone buns with sharp pointed stray tips","gray")+APR,ref="sia_anime_base.png",why="차분한 인물도 윤곽만으로 빌런처럼 보이는지 봅니다."),
 dict(id="dark",key="st09_dark",img="m4_2a",name="흑화한 하루 — 번은 그대로, 끝만 흐트러지면",lead="번과 남색 줄이 남아 있어 하루인 줄 알 수 있고, 흐트러진 끝이 마음의 변화를 말합니다.",**{"from":("04_darkening.html","4부")},
  s=d,n=spec(d,893,55,417,"번 2개","거의 대칭"),
- pr=[("유지할 것","번 두 개, 남색 줄, 분홍색을 남깁니다.","Keep: two buns, the navy streak and the pink color, so she is still recognizable."),("바꿀 것","끝을 갈라 흩뜨립니다.","Change: loose, tangled lengths with thin strands drifting away from the outline."),("표정","눈을 반쯤 내리깝니다.","Expression: cold, half-lowered eyes, closed mouth.")],
- fix=("정수리 쪽은 아직 단정합니다. 번에서도 가닥이 빠져나오면 변화가 이어져 보입니다.","Several strands have slipped out of both buns."),
+ pr=[("유지할 것","그 인물의 머리색과 표지를 남깁니다. 모아라면 머리띠입니다.","Keep: her ash-beige hair color and the white frilled headband, so she is still recognizable; no buns, no pink or navy strands."),("바꿀 것","끝을 갈라 흩뜨립니다.","Change: loose, tangled lengths with thin strands drifting away from the outline."),("표정","눈을 반쯤 내리깝니다.","Expression: cold, half-lowered eyes, closed mouth.")],
+ fix=("정수리 쪽은 아직 단정합니다. 모아로 옮길 때는 머리띠 밑에서도 가닥이 빠져나오게 해 변화가 이어져 보이게 합니다.","Several strands have slipped out from under the headband."),
  to="모아의 흑화",who=wig(MOA,"long ash-beige hair, tangled and drifting, white frilled headband slightly crooked, no buns","amber")+CARD+", cold expression",ref="moa_anime_base.png",g=[x for x in d if not (x[0]=="path" and x[2]=="T")],why="모아의 표지인 머리띠를 남기고 끝만 흐트러뜨려도 같은 효과가 나는지 봅니다."),
 dict(id="black",key="st09_black",img="m4_2b",name="검은 머리 하루 — 구조는 같고 색만 다르다",lead="앞 그림과 뼈대가 거의 같은데 다른 사람처럼 보입니다. 구조도만으로는 전해지지 않는 것이 있다는 뜻입니다.",**{"from":("04_darkening.html","4부")},
  s=e,n=spec(e,880,65,403,"번 2개","거의 대칭")+[("앞 그림과 다른 것","색","길이와 묶음은 거의 같습니다.")],
@@ -69,3 +69,6 @@ dict(id="lop",key="st09_lop",img="m6_1b",name="번 하나 하루 — 기울어�
 ]
 FR = {}
 for _i in ITEMS: _i["fr"] = FR.get(_i["id"], "Framing: upper body from the top of the head to the waist, the figure fills the picture; not a full-body picture.")
+# 결과
+OLD = {"villain":("st09_villain_try1","바깥 윤곽을 뜻하던 꺾인 선을 AI가 머리 가닥으로 읽어, 각진 가닥이 허공에 떠 있습니다. ‘이 선은 머리 전체의 경계’라고 설명을 고쳐 다시 만들고 있습니다."),"dark":("st09_dark_try1","모아의 머리에 하루의 번과 분홍·남색 가닥이 섞였습니다. 문장에 하루의 표지를 그대로 적어 둔 탓입니다. 다른 인물로 옮길 때는 구조만 남기고 표지는 바꿔 적어야 합니다.")}
+for _i in ITEMS: _i["old"] = OLD.get(_i["id"])
