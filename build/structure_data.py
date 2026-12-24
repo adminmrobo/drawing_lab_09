@@ -67,3 +67,5 @@ dict(id="lop",key="st09_lop",img="m6_1b",name="번 하나 하루 — 기울어�
  fix=("번이 하나만 남은 까닭이 그림에 없습니다. 풀린 끈 하나면 이야기가 생깁니다.","An untied purple hair ribbon hangs from the side where the other bun used to be."),
  to="시아에게 씌우기",who=wig(SIA,"jet-black hair with a single bun on the viewer's right and a long loose layered mass on the viewer's left","gray")+APR,ref="sia_anime_base.png",why="한쪽으로 쏠린 윤곽이 구조도 없이도 나오는지 비교합니다."),
 ]
+FR = {}
+for _i in ITEMS: _i["fr"] = FR.get(_i["id"], "Framing: upper body from the top of the head to the waist, the figure fills the picture; not a full-body picture.")
