@@ -160,7 +160,7 @@ The character names, settings, and images belong to the copyright holder, Ahn Sa
 | 部 | 文件 | 演员 | 步骤 |
 |---|---|---|---|
 | 目录 | `index.html` | 全体 | 三行摘要、发型地图、篇目、整体流程、登场人物、原理与出处 |
-| 第1部 试镜 | `01_audition.html` | Haru·Sia·Moa | 五个轴（向量） / 距离 / 背影 / 角色封面 |
+| 第1部 试镜 | `01_audition.html` | Haru·西娅·茉雅 | 五个轴（向量） / 距离 / 背影 / 角色封面 |
 | 第2部 主角选角 | `02_hero.html` | Haru·群众演员 | 群众中心（平均） / 显眼度（离群值） / 以分散度划分的距离 / 轮廓 |
 | 第3部 反派选角 | `03_villain.html` | Moa·Sia | 相反型 / 镜像型与方向(cos) / 加权距离 / 距离带 |
 | 第4部 黑化镜头 | `04_darkening.html` | Haru | 线性插值 / 最近邻 / 阶梯 / 固定值 |
@@ -433,13 +433,3 @@ python3 build/check_missions.py  # 연습장 미션 판정 (로컬 서버 8765)
 ```
 
 Tên nhân vật, thiết lập và hình ảnh thuộc quyền của tác giả Ahn Sangsun, không được sử dụng nếu không có sự cho phép. Hình nhân vật: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions).
-
-## 마지막 장 · 런웨이 — AI에게 건네는 드로잉 규칙 (2026-12-05)
-
-- `runway.html` — 하루(형태)·시아(표현)·모아(마감)가 이 편의 원리를 규칙 카드 3줄씩으로 AI에게 건네고, 규칙 그대로(1세트)와 보강판(2세트)을 그려 X1·X2·X3·작화선생이 심사한 뒤 최종 프롬프트를 독자에게 넘기는 1관 공통 장.
-- 다시 만들기: `python3 build/runway.py` (원본 `build/runway_series.json`, 규칙 묶음 `docs/runway_rules.json`·`docs/RUNWAY_RULES.md`, 그림 요청문 `docs/runway_jobs.jsonl`). build.py로 목차를 다시 만든 뒤에는 한 번 더 돌린다.
-- 1관 통합 드로잉 규칙서: https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/runway_all.html
-- 외국어판: `runway.en.html` 등 6개 언어(원본 `build/runway_i18n.json`, 화면 글 `build/runway_ui.py`). 심사 결과는 `build/runway_series.json`의 judging·comments·final·actual.
-
-## 구조 분해 페이지
-완성 그림 6장을 구조로 분해해 겹쳐 보고, 프롬프트로 옮겨 다시 만드는 페이지: `structure.html` (`python3 build/structure_page.py`로 생성, `build.py`를 다시 돌린 뒤에는 이 파일도 다시 실행)
