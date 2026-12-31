@@ -50,7 +50,7 @@
 ## 그림
 그림 60장(표지 8장 픽셀풍 + 본문 20·직접 만들기 24·실패 8장 애니풍)을 Genspark(gpt-image-2)로 만들어 `assets/img/`에 실었습니다(2026-12-01). 요청문은 `docs/` 의 zip과 `docs/image_requests/`(대화 15개), 파일 이름은 `checklist.csv` 그대로입니다. 요청과 다르게 나온 그림은 `build/img_notes.py`에 실제 모습을 적어 설명(alt)을 맞췄고, 직접 만들기 A·B의 실제 결과도 같은 파일에 기록했습니다. 그림 현황은 `cover_manifest.json`.
 
-- 인형으로 직접 돌려 보기: 1·2부 끝에 그 부의 자세나 표정을 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
+- 인형으로 직접 돌려 보기: 1·2부 끝에 그 부의 자세나 표정을 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판과 여섯 외국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
 
 ## 빌드와 점검
 ```
