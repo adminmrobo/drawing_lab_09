@@ -52,7 +52,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Seven hairstyles from behind. Lengths and ties hidden from the front now show.",
+    "Set \"Side turn\" to 0 degrees and compare what you miss when you see only the front."
+   ],
+   "zh": [
+    "从背后看的七种头发。正面看不到的长度和扎法显现出来。",
+    "把“水平旋转”设为 0 度，比较只看正面时会漏掉什么。"
+   ],
+   "ja": [
+    "後ろから見た七種類の髪です。前からは見えなかった長さと結び目が分かります。",
+    "「横回転」を0度に戻し、前だけを見ると何を見落とすか比べてください。"
+   ],
+   "uz": [
+    "Orqadan yetti xil soch. Oldindan koʻrinmagan uzunlik va bogʻlam bilinadi.",
+    "«Yonga aylanish»ni 0 darajaga qoʻyib, faqat oldidan qaraganda nima koʻzdan qochishini solishtiring."
+   ],
+   "ru": [
+    "Семь причёсок сзади. Видны длина и завязки, скрытые спереди.",
+    "Поставьте «Поворот вбок» на 0 градусов и сравните, что теряется, если смотреть только спереди."
+   ],
+   "vi": [
+    "Bảy kiểu tóc nhìn từ sau. Độ dài và chỗ buộc không thấy từ phía trước nay hiện ra.",
+    "Đặt \"Xoay ngang\" về 0 độ và so xem chỉ nhìn phía trước thì bỏ lỡ điều gì."
+   ]
+  }
  },
  "02_hero.html": {
   "see": "머리와 어깨만 검게 칠한 모습입니다. 리본, 모자, 두건처럼 튀어나온 곳이 있으면 더 빨리 알아봅니다.",
@@ -107,6 +133,32 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Only head and shoulders in solid black. Parts that stick out, such as a ribbon, hat or hood, make a character quicker to recognize.",
+    "Set \"Side turn\" to 90 degrees and see whether you can still tell who it is from the side."
+   ],
+   "zh": [
+    "只把头和肩涂黑。有丝带、帽子、头巾等突出部分时，更快认出是谁。",
+    "把“水平旋转”设为 90 度，看从侧面是否仍能认出是谁。"
+   ],
+   "ja": [
+    "頭と肩だけを黒く塗った姿です。リボンや帽子、頭巾のように飛び出した所があると、早く見分けられます。",
+    "「横回転」を90度に変えて、横からでも誰か分かるか見てください。"
+   ],
+   "uz": [
+    "Faqat bosh va yelka qoraga boʻyalgan. Lenta, shapka, qalpoq kabi chiqib turgan joylar boʻlsa, tezroq taniladi.",
+    "«Yonga aylanish»ni 90 darajaga qoʻyib, yondan ham kimligi bilinadimi, koʻring."
+   ],
+   "ru": [
+    "Только голова и плечи, залитые чёрным. Бант, шляпа или капюшон помогают быстрее узнать персонажа.",
+    "Поставьте «Поворот вбок» на 90 градусов и проверьте, узнаётся ли персонаж сбоку."
+   ],
+   "vi": [
+    "Chỉ đầu và vai được tô đen. Có chỗ nhô ra như nơ, mũ, khăn trùm thì nhận ra nhanh hơn.",
+    "Đặt \"Xoay ngang\" ở 90 độ và xem nhìn từ bên có còn nhận ra là ai không."
+   ]
+  }
  }
 }
